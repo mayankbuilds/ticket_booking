@@ -1,1 +1,2 @@
 rootProject.name = 'ticket_booking'
+include('app')
